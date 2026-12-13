@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "releaseNotes": "TV: OK abre la pelicula en vez de volver a Inicio, un solo toque por pulsacion y el foco vuelve al contenido al cambiar de pagina.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.16/ChiliniskyTV-mobile-v17.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.16/ChiliniskyTV-tv-v17.apk"
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "releaseNotes": "El mando de prueba ya no aparece en televisores y se puede ocultar con la X. El foco empieza en Reproducir.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.17/ChiliniskyTV-mobile-v18.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.17/ChiliniskyTV-tv-v18.apk"
 }
