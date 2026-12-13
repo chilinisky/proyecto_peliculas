@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "releaseNotes": "Ahora la app se llama ChiliniskyTV.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.3/weflix-mobile-v4.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.3/weflix-tv-v4.apk"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "releaseNotes": "Nuevo nombre ChiliniskyTV e icono de la app.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.4/weflix-mobile-v5.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.4/weflix-tv-v5.apk"
 }
