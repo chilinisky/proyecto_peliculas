@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "releaseNotes": "Arreglo de reproduccion de video en el celular: el navegador interno ya no se identifica como WebView y permite video protegido.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.13/ChiliniskyTV-mobile-v14.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.13/ChiliniskyTV-tv-v14.apk"
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "releaseNotes": "Arreglo en TV: OK ya no activa botones dos veces al mantenerlo pulsado, y el video se intenta iniciar solo.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.15/ChiliniskyTV-mobile-v16.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.15/ChiliniskyTV-tv-v16.apk"
 }
