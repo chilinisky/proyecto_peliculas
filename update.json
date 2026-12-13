@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.15",
-  "releaseNotes": "Arreglo en TV: OK ya no activa botones dos veces al mantenerlo pulsado, y el video se intenta iniciar solo.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.15/ChiliniskyTV-mobile-v16.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.15/ChiliniskyTV-tv-v16.apk"
+  "versionCode": 17,
+  "versionName": "1.0.16",
+  "releaseNotes": "TV: OK abre la pelicula en vez de volver a Inicio, un solo toque por pulsacion y el foco vuelve al contenido al cambiar de pagina.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.16/ChiliniskyTV-mobile-v17.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.16/ChiliniskyTV-tv-v17.apk"
 }
