@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "releaseNotes": "Primera versión de WeFlix para celular y Android TV, en español latino.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.2/weflix-mobile-v3.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.2/weflix-tv-v3.apk"
+}
