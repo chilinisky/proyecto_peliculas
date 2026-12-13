@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "releaseNotes": "El mando de prueba ya no aparece en televisores y se puede ocultar con la X. El foco empieza en Reproducir.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.17/ChiliniskyTV-mobile-v18.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.17/ChiliniskyTV-tv-v18.apk"
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "releaseNotes": "La barra lateral queda recogida y se abre solo mientras el mando esta en el menu.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.18/ChiliniskyTV-mobile-v19.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.18/ChiliniskyTV-tv-v19.apk"
 }
