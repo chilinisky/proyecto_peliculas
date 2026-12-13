@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "releaseNotes": "El sitio ahora se llama ChiliniskyTV y usa el icono nuevo.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.5/weflix-mobile-v6.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.5/weflix-tv-v6.apk"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "releaseNotes": "Reproductor a pantalla completa, selección de servidor en TV y cursor para el mando.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.6/weflix-mobile-v7.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.6/weflix-tv-v7.apk"
 }
