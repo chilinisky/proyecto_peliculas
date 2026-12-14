@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "releaseNotes": "En el celular el reproductor se pide como navegador de escritorio y se dan todos los permisos del video, para que no quede cargando.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.23/ChiliniskyTV-mobile-v24.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.23/ChiliniskyTV-tv-v24.apk"
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "releaseNotes": "Reproductor de TV copiado del otro proyecto: video a pantalla completa, OK para play y pausa, Arriba los servidores, Abajo sale del video y Atras vuelve.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.25/ChiliniskyTV-mobile-v26.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.25/ChiliniskyTV-tv-v26.apk"
 }
