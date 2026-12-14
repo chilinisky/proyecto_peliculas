@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.29",
-  "releaseNotes": "Cuando el internet bloquea la direccion del video, la app lo avisa en pantalla en vez de quedar en negro, y ofrece Reintentar.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.29/ChiliniskyTV-mobile-v30.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.29/ChiliniskyTV-tv-v30.apk"
+  "versionCode": 31,
+  "versionName": "1.0.30",
+  "releaseNotes": "TV: dos veces Abajo en el video abren las peliculas recomendadas o los capitulos y temporadas. Se quito el circulo del mando; OK sigue dando play/pausa.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.30/ChiliniskyTV-mobile-v31.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.30/ChiliniskyTV-tv-v31.apk"
 }
