@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.27",
-  "releaseNotes": "En el TV la ficha es solo el reproductor: al elegir una pelicula o serie se entra directo al video. En series, los capitulos se cambian con los botones de la barra.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.27/ChiliniskyTV-mobile-v28.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.27/ChiliniskyTV-tv-v28.apk"
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "releaseNotes": "Cuando el internet bloquea la direccion del video, la app lo avisa en pantalla en vez de quedar en negro, y ofrece Reintentar.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.29/ChiliniskyTV-mobile-v30.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.29/ChiliniskyTV-tv-v30.apk"
 }
