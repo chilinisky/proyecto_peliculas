@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "releaseNotes": "La app ya no corta recursos de red, asi el reproductor puede cargar el video. El reproductor usa el mismo aislamiento que el otro proyecto y tiene boton Reintentar.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.26/ChiliniskyTV-mobile-v27.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.26/ChiliniskyTV-tv-v27.apk"
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "releaseNotes": "En el TV la ficha es solo el reproductor: al elegir una pelicula o serie se entra directo al video. En series, los capitulos se cambian con los botones de la barra.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.27/ChiliniskyTV-mobile-v28.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.27/ChiliniskyTV-tv-v28.apk"
 }
