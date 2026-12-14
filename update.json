@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.25",
-  "releaseNotes": "Reproductor de TV copiado del otro proyecto: video a pantalla completa, OK para play y pausa, Arriba los servidores, Abajo sale del video y Atras vuelve.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.25/ChiliniskyTV-mobile-v26.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.25/ChiliniskyTV-tv-v26.apk"
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "releaseNotes": "La app ya no corta recursos de red, asi el reproductor puede cargar el video. El reproductor usa el mismo aislamiento que el otro proyecto y tiene boton Reintentar.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.26/ChiliniskyTV-mobile-v27.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.26/ChiliniskyTV-tv-v27.apk"
 }
