@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.22",
-  "releaseNotes": "El video abre dentro de la pagina, sin barra encima. Arriba abre los servidores, Abajo baja a los capitulos y recomendadas, y Atras sale del video.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.22/ChiliniskyTV-mobile-v23.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.22/ChiliniskyTV-tv-v23.apk"
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "releaseNotes": "En el celular el reproductor se pide como navegador de escritorio y se dan todos los permisos del video, para que no quede cargando.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.23/ChiliniskyTV-mobile-v24.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.23/ChiliniskyTV-tv-v24.apk"
 }
