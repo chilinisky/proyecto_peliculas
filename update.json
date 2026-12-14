@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "releaseNotes": "El reproductor carga el video igual que el otro proyecto: sin sandbox, con cookies y con las ventanas que abre el servidor.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.19/ChiliniskyTV-mobile-v20.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.19/ChiliniskyTV-tv-v20.apk"
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "releaseNotes": "El video ocupa toda la pantalla y OK ya no te lleva a Inicio cuando el reproductor esta abierto.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.20/ChiliniskyTV-mobile-v21.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.20/ChiliniskyTV-tv-v21.apk"
 }
