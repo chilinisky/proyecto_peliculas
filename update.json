@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "1.0.35",
-  "mobileVersionCode": 36,
-  "tvVersionCode": 36,
-  "releaseNotes": "Celular: la app pide el permiso de su VPN al abrir y la enciende sola; la VPN se apaga al cerrar la app. TV: el buscador ya no abre el teclado del televisor, solo el de la app.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.35/ChiliniskyTV-mobile-v36.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.35/ChiliniskyTV-tv-v36.apk"
+  "versionCode": 38,
+  "versionName": "1.0.37",
+  "mobileVersionCode": 38,
+  "tvVersionCode": 38,
+  "releaseNotes": "TV: al terminar de escribir en Buscar el mando pasa al primer resultado, y Arriba/Abajo ya no se van al menu lateral. Se puede bajar por los resultados y abrirlos con OK.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.37/ChiliniskyTV-mobile-v38.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.37/ChiliniskyTV-tv-v38.apk"
 }
