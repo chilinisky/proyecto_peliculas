@@ -1,7 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.32",
-  "releaseNotes": "El aviso de bloqueo ya no tapa el video: solo aparece cuando falla la direccion del video. La app cambia de servidor sola y, si ninguno responde, ofrece su propia VPN con DNS cifrado para saltar el bloqueo del proveedor.",
-  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.32/ChiliniskyTV-mobile-v33.apk",
-  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.32/ChiliniskyTV-tv-v33.apk"
+  "versionCode": 36,
+  "versionName": "1.0.35",
+  "mobileVersionCode": 36,
+  "tvVersionCode": 36,
+  "releaseNotes": "Celular: la app pide el permiso de su VPN al abrir y la enciende sola; la VPN se apaga al cerrar la app. TV: el buscador ya no abre el teclado del televisor, solo el de la app.",
+  "mobileApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.35/ChiliniskyTV-mobile-v36.apk",
+  "tvApkUrl": "https://github.com/chilinisky/proyecto_peliculas/releases/download/v1.0.35/ChiliniskyTV-tv-v36.apk"
 }
